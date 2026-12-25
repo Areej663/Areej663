@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Areej Fatima 👋
 
-<!--
-**Areej663/Areej663** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate from **LCWU** (Lahore College for Women University),
+with a short course in Artificial Intelligence from **UET**.
 
-Here are some ideas to get you started:
+I'm interested in **Generative AI / AI application development** — building
+useful tools with Python, React, and LLM APIs — and I'm currently looking for
+an **AI internship or junior role** where I can learn from a real team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### CareerPilot AI
+A career-preparation web app for students and fresh graduates in Pakistan:
+resume–job keyword matching with skill-gap analysis, a resume builder,
+cover letter drafts, mock interview practice, and a job application tracker.
+
+- Live demo: https://careerpilot-ai-nine-mu.vercel.app/
+- Code: https://github.com/Areej663/careerpilot-ai
+- Stack: React 19 + Vite, JavaScript, CSS, Python, FastAPI, Vercel
+
+## Skills
+
+- **Languages:** Python, JavaScript, HTML, CSS, SQL (basics)
+- **Frontend:** React, Vite
+- **Backend:** FastAPI (learning), REST APIs
+- **AI:** applied AI concepts from my UET short course; currently learning
+  LLM APIs and RAG by improving CareerPilot AI
+- **Tools:** Git, GitHub, Vercel
+
+## Currently
+
+- Improving CareerPilot AI: deploying its FastAPI backend and adding
+  real LLM-powered feedback.
+- Learning in public and preparing for AI internships/jobs.
+
+## Contact
+
+- GitHub: https://github.com/Areej663
